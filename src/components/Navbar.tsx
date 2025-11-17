@@ -71,17 +71,9 @@ const Navbar = () => {
               </SheetTrigger>
               <SheetContent side="right" className="w-full sm:max-w-full">
                 <SheetHeader>
-                  <div className="flex items-center justify-between mb-8">
+                  <div className="flex items-start justify-start flex-col w-full mb-8">
                     <SheetTitle className="text-3xl font-bold text-primary">Menu</SheetTitle>
-                    <Button
-                      variant="outline"
-                      size="icon"
-                      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                    >
-                      <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-                      <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-                      <span className="sr-only">Toggle theme</span>
-                    </Button>
+                   
                   </div>
                 </SheetHeader>
                 <div className="flex flex-col gap-6 mt-8">
@@ -117,6 +109,17 @@ const Navbar = () => {
                   >
                     Events
                   </button>
+                  
+
+                   <Button className="   "
+                      variant="outline"
+                      size="icon"
+                      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+                    >
+                      <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+                      <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+                      <span className="sr-only">Toggle theme</span>
+                    </Button>
                 </div>
               </SheetContent>
             </Sheet>
